@@ -3,35 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>7tomars Mercusuar</title>
-<meta name="description" content="Garapan airdrop, testnet & tutorial crypto dari 7tomars.">
+<title>7tomars — Mercusuar & Vex Roxy</title>
+<meta name="description" content="Garapan airdrop, testnet, tutorial crypto, dan animasi 3D Vex & Roxy dari 7tomars.">
 <link rel="icon" href="avatar.jpg">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f1a;color:#e8ecf4;min-height:100vh;display:flex;justify-content:center;padding:40px 16px}
-main{width:100%;max-width:480px;text-align:center}
-img.av{width:96px;height:96px;border-radius:50%;border:3px solid #f5a524;object-fit:cover}
-h1{font-size:1.4rem;margin:14px 0 4px}
-p.bio{color:#9aa4b8;font-size:.95rem;margin-bottom:24px}
-h2{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#f5a524;margin:28px 0 12px;text-align:left}
-a.btn{display:block;background:#151b2b;border:1px solid #232c42;border-radius:14px;padding:14px 16px;margin-bottom:10px;color:#e8ecf4;text-decoration:none;font-weight:600;transition:.15s}
-a.btn:hover{border-color:#f5a524;transform:translateY(-1px)}
-a.btn small{display:block;font-weight:400;color:#9aa4b8;font-size:.8rem;margin-top:3px}
-footer{margin-top:32px;color:#5c667c;font-size:.75rem}
+:root{--bg:#07090f;--card:#111625;--line:#232c42;--text:#eef1f8;--muted:#9aa4b8;--amber:#f5a524;--lime:#b6f34a;--pink:#ff4fa3}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#1a2340 0%,var(--bg) 60%);color:var(--text);min-height:100vh;display:flex;justify-content:center;padding:44px 16px 36px}
+main{width:100%;max-width:520px}
+.hero{text-align:center;margin-bottom:8px}
+img.av{width:104px;height:104px;border-radius:50%;border:3px solid var(--amber);object-fit:cover;box-shadow:0 12px 40px rgba(245,165,36,.25)}
+h1{font-size:1.65rem;letter-spacing:-.02em;margin:16px 0 6px}
+.bio{color:var(--muted);font-size:.98rem;line-height:1.55;max-width:420px;margin:0 auto}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.badge{font-size:.75rem;font-weight:700;letter-spacing:.04em;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.badge.a{color:var(--amber)}.badge.l{color:var(--lime)}.badge.p{color:var(--pink)}
+h2{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:32px 0 12px}
+h2.vex{color:var(--pink)}
+a.btn{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:10px;color:var(--text);text-decoration:none;transition:.15s}
+a.btn:hover{border-color:var(--amber);transform:translateY(-2px)}
+a.btn.vex:hover{border-color:var(--pink)}
+.ico{width:42px;height:42px;flex:0 0 42px;border-radius:12px;display:grid;place-items:center;font-weight:900;font-size:1.05rem;background:#0b0f1a;border:1px solid var(--line)}
+.btn b{display:block;font-size:1rem}
+.btn small{display:block;color:var(--muted);font-size:.83rem;margin-top:2px;line-height:1.4}
+.arrow{margin-left:auto;color:var(--muted)}
+.ep{background:linear-gradient(135deg,rgba(182,243,74,.12),rgba(255,79,163,.12));border:1px solid rgba(255,79,163,.45);border-radius:18px;padding:18px;margin-bottom:12px}
+.ep b{font-size:1.05rem}.ep p{color:var(--muted);font-size:.9rem;line-height:1.55;margin-top:6px}
+footer{margin-top:36px;text-align:center;color:#5c667c;font-size:.78rem;line-height:1.6}
 </style>
 </head>
 <body>
 <main>
+<section class="hero">
 <img class="av" src="avatar.jpg" alt="7tomars">
-<h1>7tomars Mercusuar</h1>
-<p class="bio">Garapan airdrop, testnet &amp; tutorial crypto. Tutorial di X, update di grup NT.</p>
+<h1>7tomars</h1>
+<p class="bio">Mercusuar garapan airdrop, testnet &amp; tutorial crypto. Plus animasi 3D pendek Vex &amp; Roxy.</p>
+<div class="badges"><span class="badge a">AIRDROP</span><span class="badge l">TESTNET</span><span class="badge p">VEX &amp; ROXY</span></div>
+</section>
 
-<h2>Sosial</h2>
-<a class="btn" href="https://x.com/7tomars" target="_blank" rel="noopener">X / Twitter<small>@7tomars · tutorial lengkap</small></a>
-<a class="btn" href="https://t.me/NTExhaust" target="_blank" rel="noopener">Telegram NT<small>NTExhaust · kanal kedua</small></a>
- <a class="btn" href="https://www.facebook.com/profile.php?id=61597736346326" target="_blank" rel="noopener">Facebook Vex &amp; Roxy<small>animasi 3D pendek · ep.01 tayang</small></a>
+<h2>Garapan &amp; Tutorial</h2>
+<a class="btn" href="https://x.com/7tomars" target="_blank" rel="noopener"><span class="ico">X</span><span><b>X / Twitter</b><small>@7tomars · tutorial lengkap, update garapan tiap hari</small></span><span class="arrow">›</span></a>
+<a class="btn" href="https://t.me/NTExhaust" target="_blank" rel="noopener"><span class="ico">✈</span><span><b>Telegram NT</b><small>NTExhaust · diskusi &amp; support member</small></span><span class="arrow">›</span></a>
 
-<footer>DYOR · bukan saran finansial · © 2026 7tomars</footer>
+<h2 class="vex">Vex &amp; Roxy — Animasi 3D</h2>
+<div class="ep"><b>EP03 tayang: He&rsquo;s late... forgiven or not?</b><p>Vex ngebut skateboard nunjukin skill-nya demi ulang tahun Roxy. Dialog Inggris, sound efek, loop.</p></div>
+<a class="btn vex" href="https://www.instagram.com/vexr.oxy" target="_blank" rel="noopener"><span class="ico">◎</span><span><b>Instagram</b><small>@vexr.oxy · episode terbaru di sini dulu</small></span><span class="arrow">›</span></a>
+<a class="btn vex" href="https://www.tiktok.com/@vexr.oxy" target="_blank" rel="noopener"><span class="ico">♪</span><span><b>TikTok</b><small>@vexr.oxy · animasi 3D pendek</small></span><span class="arrow">›</span></a>
+<a class="btn vex" href="https://www.facebook.com/profile.php?id=61597736346326" target="_blank" rel="noopener"><span class="ico">f</span><span><b>Facebook Vex &amp; Roxy</b><small>halaman resmi · ep.03 tayang</small></span><span class="arrow">›</span></a>
+
+<footer>DYOR · bukan saran finansial<br>© 2026 7tomars</footer>
 </main>
 </body>
 </html>
